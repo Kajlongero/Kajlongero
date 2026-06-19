@@ -28,7 +28,11 @@ As a Brian May said: So still the cloud it hangs, Over us and we're alone, But s
 - RFC 9110 - HTTP Semantics
 - RFC 9111 - HTTP Caching
 - RFC 9112 - HTTP 1.1
-- draft-ietf-httpbis-rfc6265bis-22 - In Progress
+- draft-ietf-httpbis-rfc6265bis-22
+- RFC 8256 - HTTP Inmutable Responses
+- RFC 7239 - Forwarded HTTP Extension
+- RFC 8941 - Structured Field Values for HTTP
+- RFC 9451 - HTTP Message Signatures - In Progress
 
 <!--
 **Kajlongero/Kajlongero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
