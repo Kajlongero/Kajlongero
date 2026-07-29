@@ -32,6 +32,10 @@ As a Brian May said: So still the cloud it hangs, Over us and we're alone, But s
 - RFC 8256 - HTTP Inmutable Responses
 - RFC 7239 - Forwarded HTTP Extension
 - RFC 8941 - Structured Field Values for HTTP
+- RFC 9700 - Best Current Practices for OAuth 2.0 Security
+- RFC 9728 - OAuth 2.0 Protected Resource Metadata
+- RFC 7662 - OAuth 2.0 Token Introspection
+- RFC 7800 - Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs) - In Progress
 - RFC 9451 - HTTP Message Signatures - In Progress
 
 <!--
