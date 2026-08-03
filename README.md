@@ -29,14 +29,14 @@ As a Brian May said: So still the cloud it hangs, Over us and we're alone, But s
 - RFC 9111 - HTTP Caching
 - RFC 9112 - HTTP 1.1
 - draft-ietf-httpbis-rfc6265bis-22
-- RFC 8256 - HTTP Inmutable Responses
+- RFC 8246 - HTTP Inmutable Responses
 - RFC 7239 - Forwarded HTTP Extension
 - RFC 8941 - Structured Field Values for HTTP
 - RFC 9700 - Best Current Practices for OAuth 2.0 Security
 - RFC 9728 - OAuth 2.0 Protected Resource Metadata
 - RFC 7662 - OAuth 2.0 Token Introspection
-- RFC 7800 - Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs) - In Progress
-- RFC 9451 - HTTP Message Signatures - In Progress
+- RFC 7800 - Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs)
+- RFC 9421 - HTTP Message Signatures - In Progress
 
 <!--
 **Kajlongero/Kajlongero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
