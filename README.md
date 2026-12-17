@@ -37,6 +37,15 @@ As a Brian May said: So still the cloud it hangs, Over us and we're alone, But s
 - RFC 7662 - OAuth 2.0 Token Introspection
 - RFC 7800 - Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs)
 - RFC 9421 - HTTP Message Signatures - In Progress
+- RFC 9207 — OAuth 2.0 Authorization Server Issuer Identification
+- RFC 8252 — OAuth 2.0 for Native Apps
+- draft-ietf-oauth-rfc7523bis — JWT Profile for OAuth 2.0 Client Authentication (update)
+- RFC 7797 — JSON Web Signature (JWS) Unencoded Payload Option
+- RFC 9864 — Fully-Specified Algorithms for JOSE and COSE
+- RFC 9964 — ML-DSA in JOSE (AKP keys)
+- RFC 8693 — OAuth 2.0 Token Exchange
+- RFC 4226 — HOTP: An HMAC-Based One-Time Password Algorithm
+- RFC 6238 — TOTP: Time-Based One-Time Password Algorithm - In progress
 
 ## Projects
 
