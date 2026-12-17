@@ -38,6 +38,12 @@ As a Brian May said: So still the cloud it hangs, Over us and we're alone, But s
 - RFC 7800 - Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs)
 - RFC 9421 - HTTP Message Signatures - In Progress
 
+## Projects
+
+**[kauthnz-jose](https://crates.io/crates/kauthnz-jose)**: JWS, JWK and JWT for Rust, where the algorithm belongs to the key.
+Implements RFC 7515, 7517, 7518 (signatures), 7519, 7638, 7797, 8037 (Ed25519) and 9964 (ML-DSA),
+following RFC 8725 and its revision. Tested against Wycheproof.
+
 <!--
 **Kajlongero/Kajlongero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
